@@ -35,7 +35,7 @@ def main():
     p=Path("docs/data"); p.mkdir(parents=True,exist_ok=True)
     h=p/"history.json"
     history=json.loads(h.read_text()) if h.exists() else []
-    history=(history+[snap])[-180:]
+    history.append(snap)
     h.write_text(json.dumps(history,indent=2))
     (p/"latest.json").write_text(json.dumps(snap,indent=2))
     with (p/"history.csv").open("w",newline="",encoding="utf-8-sig") as f:
