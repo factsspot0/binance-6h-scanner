@@ -6338,5 +6338,133 @@
         "volume": 590706.1296
       }
     ]
+  },
+  {
+    "time": "2026-12-13T21:59:47.314000+00:00",
+    "count": 540,
+    "gainers": [
+      {
+        "symbol": "XPLUSDT",
+        "change6h": 9.112240907313263,
+        "change24h": 11.6,
+        "volume": 5223155.055722
+      },
+      {
+        "symbol": "EDENUSDT",
+        "change6h": 8.754993342210371,
+        "change24h": 44.734,
+        "volume": 37723800.318521
+      },
+      {
+        "symbol": "HEIUSDT",
+        "change6h": 4.1362530413625365,
+        "change24h": -5.934,
+        "volume": 3582108.20629
+      },
+      {
+        "symbol": "PROMUSDT",
+        "change6h": 3.402268178785861,
+        "change24h": -4.615,
+        "volume": 1321073.48245
+      },
+      {
+        "symbol": "NOMUSDT",
+        "change6h": 2.8846153846153966,
+        "change24h": 0.848,
+        "volume": 436250.273016
+      },
+      {
+        "symbol": "SPKUSDT",
+        "change6h": 2.6257368139018578,
+        "change24h": 8.13,
+        "volume": 1070294.961019
+      },
+      {
+        "symbol": "HEMIUSDT",
+        "change6h": 2.60869565217392,
+        "change24h": 1.288,
+        "volume": 458710.786394
+      },
+      {
+        "symbol": "ALLOUSDT",
+        "change6h": 2.52890173410405,
+        "change24h": 2.307,
+        "volume": 2084811.2638
+      },
+      {
+        "symbol": "MONUSDT",
+        "change6h": 2.522764591730109,
+        "change24h": -5.582,
+        "volume": 6736320.548817
+      },
+      {
+        "symbol": "SAGAUSDT",
+        "change6h": 2.4332810047095865,
+        "change24h": 2.837,
+        "volume": 1605207.950974
+      }
+    ],
+    "losers": [
+      {
+        "symbol": "INITUSDT",
+        "change6h": -29.175041510093504,
+        "change24h": 9.505,
+        "volume": 28515369.393581
+      },
+      {
+        "symbol": "CFXUSDT",
+        "change6h": -8.23607869289763,
+        "change24h": 4.124,
+        "volume": 7464411.39598
+      },
+      {
+        "symbol": "PREDICTUSDT",
+        "change6h": -7.985544415947777,
+        "change24h": -10.103,
+        "volume": 6748307.62222
+      },
+      {
+        "symbol": "PORTALUSDT",
+        "change6h": -5.326231691078565,
+        "change24h": -23.342,
+        "volume": 4814345.607471
+      },
+      {
+        "symbol": "CKBUSDT",
+        "change6h": -4.750778816199386,
+        "change24h": 1.747,
+        "volume": 2574814.214272
+      },
+      {
+        "symbol": "PORTOUSDT",
+        "change6h": -4.4910179640718635,
+        "change24h": -23.317,
+        "volume": 3096849.93986
+      },
+      {
+        "symbol": "ZAMAUSDT",
+        "change6h": -4.324324324324314,
+        "change24h": -6.126,
+        "volume": 2193420.59898
+      },
+      {
+        "symbol": "SYNUSDT",
+        "change6h": -4.067547723935383,
+        "change24h": -0.214,
+        "volume": 871271.111798
+      },
+      {
+        "symbol": "ENSUSDT",
+        "change6h": -3.9867109634551423,
+        "change24h": 5.091,
+        "volume": 1889120.7666
+      },
+      {
+        "symbol": "TKOUSDT",
+        "change6h": -3.5947712418300637,
+        "change24h": -5.449,
+        "volume": 256032.14767
+      }
+    ]
   }
 ]
