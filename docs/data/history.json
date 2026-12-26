@@ -12994,5 +12994,133 @@
         "volume": 6978678.25517
       }
     ]
+  },
+  {
+    "time": "2026-12-26T21:29:13.307000+00:00",
+    "count": 541,
+    "gainers": [
+      {
+        "symbol": "PSGUSDT",
+        "change6h": 25.20661157024793,
+        "change24h": 24.18,
+        "volume": 1849264.79578
+      },
+      {
+        "symbol": "DYMUSDT",
+        "change6h": 11.56211562115621,
+        "change24h": 15.394,
+        "volume": 5138295.755057
+      },
+      {
+        "symbol": "TAOUSDT",
+        "change6h": 4.481792717086841,
+        "change24h": 9.384,
+        "volume": 18978719.48792
+      },
+      {
+        "symbol": "BARUSDT",
+        "change6h": 3.7267080745341685,
+        "change24h": 4.375,
+        "volume": 1014482.14551
+      },
+      {
+        "symbol": "PORTOUSDT",
+        "change6h": 3.6912751677852462,
+        "change24h": 3.344,
+        "volume": 430118.89509
+      },
+      {
+        "symbol": "CITYUSDT",
+        "change6h": 3.208556149732633,
+        "change24h": 1.047,
+        "volume": 420937.84691
+      },
+      {
+        "symbol": "LAZIOUSDT",
+        "change6h": 2.6515151515151603,
+        "change24h": 1.88,
+        "volume": 624625.65535
+      },
+      {
+        "symbol": "JUVUSDT",
+        "change6h": 1.5873015873015817,
+        "change24h": 0.524,
+        "volume": 272829.7814
+      },
+      {
+        "symbol": "TNSRUSDT",
+        "change6h": 1.5873015873015817,
+        "change24h": -1.538,
+        "volume": 757810.84666
+      },
+      {
+        "symbol": "WLFIUSDT",
+        "change6h": 1.538461538461533,
+        "change24h": 0.0,
+        "volume": 776789.62067
+      }
+    ],
+    "losers": [
+      {
+        "symbol": "SYNUSDT",
+        "change6h": -7.048406139315233,
+        "change24h": 2.767,
+        "volume": 1141125.021348
+      },
+      {
+        "symbol": "MOVEUSDT",
+        "change6h": -6.927352123858677,
+        "change24h": 29.067,
+        "volume": 8115729.6397919
+      },
+      {
+        "symbol": "GUNUSDT",
+        "change6h": -5.371530886302589,
+        "change24h": -4.17,
+        "volume": 1863694.498031
+      },
+      {
+        "symbol": "ACHUSDT",
+        "change6h": -5.211726384364823,
+        "change24h": -1.689,
+        "volume": 253942.99264
+      },
+      {
+        "symbol": "CKBUSDT",
+        "change6h": -4.51070336391437,
+        "change24h": -1.498,
+        "volume": 692622.755781
+      },
+      {
+        "symbol": "CATIUSDT",
+        "change6h": -4.233700254021999,
+        "change24h": -17.82,
+        "volume": 7860683.261284
+      },
+      {
+        "symbol": "INITUSDT",
+        "change6h": -4.221783358795694,
+        "change24h": -0.171,
+        "volume": 1859098.19606
+      },
+      {
+        "symbol": "STOUSDT",
+        "change6h": -4.142011834319526,
+        "change24h": -6.897,
+        "volume": 244542.67986
+      },
+      {
+        "symbol": "SAPIENUSDT",
+        "change6h": -4.124393471548293,
+        "change24h": -6.556,
+        "volume": 355655.772872
+      },
+      {
+        "symbol": "RONINUSDT",
+        "change6h": -4.067796610169494,
+        "change24h": -3.082,
+        "volume": 578592.772887
+      }
+    ]
   }
 ]
